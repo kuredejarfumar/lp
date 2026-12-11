@@ -26,5 +26,5 @@ spacing:
 # DESIGN.md: Kure 2.3 Final Contract
 
 - **Single-Line Floating Timer Pill (Screen 12):** `position: fixed; top: 12px;` centered pill without logo/watermark so urgency copy + countdown always fit cleanly on 1 horizontal line on mobile and desktop.
-- **Hero Deliverable Mockup:** Uses custom studio bundle image (`assets/kure_mockup.png`) blended onto `#F2F2F0`, replacing the wrapped price gradient card.
-- **Single Featured Pricing Card:** Removes the secondary `$24` card; centers one crisp `$27 USD` (`$97 USD` anchor) card with clean spacing, concise single-line green CTA (`QUIERO MI ACCESO COMPLETO`), and full Kiwify payment brand icons underneath (Visa, Mastercard, Amex, PayPal, OXXO, Apple Pay, Google Pay).
+- **Hero Deliverable Mockup:** Uses custom studio bundle images (`assets/kure_mockup.jpg` for ES and `assets/kure_mockup_pt.jpg` for PT) blended onto `#F2F2F0`, replacing the previous SVG/price gradient card.
+- **Single Featured Pricing Card:** Removes the secondary `$24` card; centers one crisp `$27 USD` (`$97 USD` anchor) card with clean spacing, concise single-line green CTA (`QUIERO MI ACCESO COMPLETO`), and full KashPay payment brand icons underneath (Visa, Mastercard, Amex, PayPal, OXXO, Apple Pay, Google Pay).
