@@ -1687,23 +1687,6 @@
   src="https://www.facebook.com/tr?id=1750013049880379&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
-  <!-- Utmify Pixel & UTMs (Stripe-ready) -->
-  <script>
-    window.pixelId = "6b1c1b7fe7ade890c3d7614c";
-    var a = document.createElement("script");
-    a.setAttribute("async", "");
-    a.setAttribute("defer", "");
-    a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
-    document.head.appendChild(a);
-  </script>
-  <script
-    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
-    data-utmify-prevent-xcod-sck
-    data-utmify-prevent-subids
-    data-utmify-is-stripe
-    async
-    defer
-  ></script>
 </head>
 
 <body>
@@ -3000,14 +2983,8 @@
       if (stepParam >= 1 && stepParam <= 12) {
         if (stepParam === 10) previewDiagnosis();
         else goScreen(stepParam);
-      } else if (KURE_STATE.step > 1 && KURE_STATE.step <= 12) {
-        if (KURE_STATE.step === 10) {
-          goScreen(10);
-          renderDiagnosisContent();
-        } else {
-          goScreen(KURE_STATE.step);
-        }
       } else {
+        KURE_STATE.step = 1;
         updateHeaderChrome(1);
       }
     }
